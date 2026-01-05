@@ -1,0 +1,113 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:layout_width="350dp"
+        android:layout_height="73dp"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginBottom="60dp"
+        android:fontFamily="@font/bruno_ace"
+        android:text="Tambah Data Pembayaran Cicilan"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/editkodecicilan"
+        android:hint="Kode Bayar Cicilan"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="50sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:text="Kode Kredit"/>
+
+    <Spinner
+        android:id="@+id/spinnerkodekredit"
+        android:layout_width="314dp"
+        android:layout_height="53dp" />
+
+    <EditText
+        android:id="@+id/edittanggal"
+        android:hint="Tanggal Bayar Cicilan"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="date"
+        android:focusable="false"
+        android:clickable="true"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editcicilke"
+        android:hint="Cicilan ke"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editbayar"
+        android:hint="Besar Cicilan"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editsisake"
+        android:hint="Sisa Cicilan"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editsisaharga"
+        android:hint="Sisa Harga Cicilan"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <Button
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_marginTop="60dp"
+        android:layout_height="60sp"
+        android:backgroundTint="@color/blue"
+        android:text="SIMPAN"
+        android:id="@+id/tombolsimpan"
+        android:fontFamily="@font/poppins_semibold"/>
+
+</LinearLayout>

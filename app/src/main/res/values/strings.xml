@@ -1,0 +1,4 @@
+<resources>
+    <string name="base_url">http://10.185.65.202/AndroCar/</string>
+    <string name="app_name">PenjualanMobilAPK</string>
+</resources>

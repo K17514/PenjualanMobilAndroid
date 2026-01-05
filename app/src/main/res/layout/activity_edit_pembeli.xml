@@ -1,0 +1,72 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginBottom="60dp"
+        android:fontFamily="@font/bruno_ace"
+        android:text="Edit Data Pembeli"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/editnama"
+        android:hint="Nama Pembeli"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editalamat"
+        android:hint="Alamat"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editnohp"
+        android:hint="Nomor Telepon"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+    <Button
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_marginTop="60dp"
+        android:layout_height="60sp"
+        android:backgroundTint="@color/blue"
+        android:text="UPDATE"
+        android:id="@+id/btnUpdate"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="60sp"
+        android:backgroundTint="@color/blue"
+        android:text="BATAL"
+        android:id="@+id/btnBatal"
+        android:fontFamily="@font/poppins_semibold"/>
+
+</LinearLayout>

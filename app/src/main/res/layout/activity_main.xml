@@ -1,0 +1,54 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginBottom="60dp"
+        android:fontFamily="@font/bruno_ace"
+        android:text="Login"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edituser"
+        android:hint="Username"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="16dp"/>
+    <EditText
+        android:id="@+id/editpass"
+        android:hint="Password"
+        android:textColorHint="@color/grey"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:layout_marginTop="60dp"
+        android:layout_height="60sp"
+        android:backgroundTint="@color/blue"
+        android:text="SIMPAN"
+        android:id="@+id/tombolsimpan"
+        android:fontFamily="@font/poppins_semibold"/>
+
+</LinearLayout>

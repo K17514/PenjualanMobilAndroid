@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginTop="60dp"
+        android:fontFamily="@font/bruno_ace"
+        android:text="Menu Data Pembayaran Cicilan"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ TAMBAH DATA"
+        android:layout_marginBottom="30dp"
+        android:layout_marginHorizontal="50dp"
+        android:backgroundTint="@color/blue"
+        android:id="@+id/tomboltambah"
+        android:fontFamily="@font/poppins_semibold"/>
+
+    <ListView
+        android:id="@+id/listbayarcicilan"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginBottom="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

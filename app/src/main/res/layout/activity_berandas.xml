@@ -1,0 +1,92 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        android:fontFamily="@font/bruno_ace"
+        android:lineSpacingExtra="20sp"
+        android:text="Welcome to"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold|italic" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="150dp"
+        android:fontFamily="@font/bruno_ace"
+        android:lineSpacingExtra="20sp"
+        android:text="∆ CAR DEALER"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="38sp"
+        android:textStyle="bold|italic" />
+
+    <Button
+        android:id="@+id/tombolmobil"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="60sp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="DATA MOBIL" />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="DATA PEMBELI"
+        android:id="@+id/tombolpembeli"
+        android:layout_marginHorizontal="60sp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="DATA PAKET"
+        android:id="@+id/tombolpaket"
+        android:layout_marginHorizontal="60sp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="DATA BELI CASH"
+        android:id="@+id/tombolbeli"
+        android:layout_marginHorizontal="60sp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="DATA BELI KREDIT"
+        android:id="@+id/tombolkredit"
+        android:layout_marginHorizontal="60sp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="DATA BAYAR CICILAN"
+        android:id="@+id/tombolcicil"
+        android:layout_marginHorizontal="60sp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="LOG OUT"
+        android:id="@+id/tombollogout"
+        android:layout_marginHorizontal="60sp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/poppins_semibold"/>
+</LinearLayout>
